@@ -1,0 +1,14 @@
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\bin\Debug\net9.0\GeradorDeSenhaDeAtendimento.exe
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\bin\Debug\net9.0\GeradorDeSenhaDeAtendimento.deps.json
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\bin\Debug\net9.0\GeradorDeSenhaDeAtendimento.runtimeconfig.json
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\bin\Debug\net9.0\GeradorDeSenhaDeAtendimento.dll
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\bin\Debug\net9.0\GeradorDeSenhaDeAtendimento.pdb
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.AssemblyInfoInputs.cache
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.AssemblyInfo.cs
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.csproj.CoreCompileInputs.cache
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.dll
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\refint\GeradorDeSenhaDeAtendimento.dll
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.pdb
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\GeradorDeSenhaDeAtendimento.genruntimeconfig.cache
+C:\Users\cauanPc\source\repos\GeradorDeSenhaDeAtendimento\obj\Debug\net9.0\ref\GeradorDeSenhaDeAtendimento.dll
